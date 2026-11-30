@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.16.0',
-            'version' => '0.16.0.0',
-            'reference' => 'ec915f26968d102e076091279d7c1460ce8c7bc4',
+            'pretty_version' => '0.16.1-alpha.1796059938',
+            'version' => '0.16.1.0-alpha1796059938',
+            'reference' => '9676f88d2bdc79ad567bbd9cf696860fe2b33b13',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../automattic/jetpack-admin-ui',
             'aliases' => array(),
