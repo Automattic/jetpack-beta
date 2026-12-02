@@ -8,7 +8,7 @@
 		"issues": "https://github.com/Automattic/jetpack/issues"
 	},
 	"require": {
-		"automattic/jetpack-admin-ui": "^0.17.0",
+		"automattic/jetpack-admin-ui": "^0.17.1",
 		"automattic/jetpack-autoloader": "^6.0.4",
 		"automattic/jetpack-logo": "^4.0.2",
 		"automattic/jetpack-redirect": "^4.0.1",
@@ -27,7 +27,7 @@
 		"allow-plugins": {
 			"automattic/jetpack-autoloader": true
 		},
-		"autoloader-suffix": "567fa3f555de8fd218dfdc1688bb97b5_betaⓥ4_3_2_alpha",
+		"autoloader-suffix": "567fa3f555de8fd218dfdc1688bb97b5_betaⓥ4_3_2",
 		"sort-packages": true
 	},
 	"extra": {

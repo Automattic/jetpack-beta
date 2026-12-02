@@ -1,14 +1,11 @@
 # Changelog
 
-## 4.3.2-alpha - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## 4.3.2 - 2026-12-02
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#54666]
 
 ### Fixed
-- Search: Implement more robust branch match highlighting.
+- Search: Implement more robust branch match highlighting. [#55747]
 
 ## 4.3.1 - 2026-10-15
 ### Changed
