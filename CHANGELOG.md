@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.3.3-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## 4.3.2 - 2026-12-02
 ### Changed
 - Update package dependencies. [#54666]
