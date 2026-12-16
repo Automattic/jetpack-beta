@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.3.4-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
+
 ## 4.3.3 - 2026-12-10
 ### Changed
 - Update package dependencies. [#55889]
